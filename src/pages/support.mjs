@@ -42,7 +42,7 @@ export function inquiryForm(site, defaultType = '') {
     <dl>
       <div><dt>전화</dt><dd><a href="tel:${esc(site.tel)}">${esc(site.tel)}</a></dd></div>
       <div><dt>이메일</dt><dd><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></dd></div>
-      <div><dt>업무 시간</dt><dd>${esc(site.businessHours)}</dd></div>
+      <div><dt>업무 시간</dt><dd>${esc(site.businessHours).replace('|', '<br>')}</dd></div>
       <div><dt>주소</dt><dd>${esc(site.address)}</dd></div>
     </dl>
     <a class="textLink" href="@/company/location.html">오시는 길 ${arrow}</a>

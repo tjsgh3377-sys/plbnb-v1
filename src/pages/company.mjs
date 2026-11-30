@@ -208,7 +208,7 @@ ${company.coCeo ? `
       <div><dt>주소</dt><dd>${esc(site.address)}</dd></div>
       <div><dt>전화</dt><dd><a href="tel:${esc(site.tel)}">${esc(site.tel)}</a></dd></div>
       <div><dt>이메일</dt><dd><a href="mailto:${esc(site.email)}">${esc(site.email)}</a></dd></div>
-      <div><dt>업무 시간</dt><dd>${esc(site.businessHours)}</dd></div>
+      <div><dt>업무 시간</dt><dd>${esc(site.businessHours).replace('|', '<br>')}</dd></div>
     </dl>
     <div class="btnRow">
       ${ext(`https://map.naver.com/p/search/${mapQ}`, '네이버 지도에서 보기')}
