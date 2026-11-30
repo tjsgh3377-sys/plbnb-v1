@@ -81,6 +81,71 @@
       }
     },
     {
+      "id": "imperial-dream-xo",
+      "name": "임페리얼드림XO",
+      "company": "남양유업",
+      "category": "분유",
+      "summary": "남양유업의 분유 제품입니다. PLBNB의 한국인 모유 유래 균주 PL1536이 적용되었습니다.",
+      "techText": "한국인 모유 유래 균주 공급",
+      "image": "images/products/imperial-dream-xo.jpg",
+      "officialUrl": "https://company.namyangi.com/ko/brand/prd/detail?prdSn=19",
+      "related": {
+        "strains": [
+          "pl1536"
+        ]
+      }
+    },
+    {
+      "id": "i-am-mother",
+      "name": "아이엠마더",
+      "company": "남양유업",
+      "category": "분유",
+      "summary": "남양유업의 분유 제품입니다. PLBNB의 한국인 모유 유래 균주 PL1536이 적용되었습니다.",
+      "techText": "한국인 모유 유래 균주 공급",
+      "image": "images/products/i-am-mother.jpg",
+      "officialUrl": "https://company.namyangi.com/ko/brand/prd/detail?prdSn=24",
+      "related": {
+        "strains": [
+          "pl1536"
+        ]
+      }
+    },
+    {
+      "id": "wejoy",
+      "name": "위조이",
+      "nameEn": "we joy",
+      "company": "삼육식품",
+      "category": "혼합음료",
+      "summary": "삼육식품의 음료 제품입니다. PLBNB의 균주 PL9001이 적용되었으며, 제품 포장에 균주명(PL 9001)과 관련 특허 출원번호가 표기되어 있습니다.",
+      "techText": "위 건강에 도움을 주는 균주 공급",
+      "image": "images/products/wejoy.jpg",
+      "officialUrl": "",
+      "related": {
+        "strains": [
+          "pl9001"
+        ],
+        "patents": [
+          "10-0449597"
+        ]
+      }
+    },
+    {
+      "id": "soy-tropical",
+      "name": "소이 트로피칼 퓨전",
+      "nameEn": "Tropical Fusion",
+      "company": "삼육식품",
+      "category": "음료",
+      "summary": "삼육식품의 음료 제품입니다. PLBNB의 균주 PL9001이 적용되었습니다.",
+      "techText": "위 건강에 도움을 주는 균주 공급",
+      "image": "images/products/soy-tropical.png",
+      "officialUrl": "",
+      "related": {
+        "strains": [
+          "pl9001"
+        ]
+      }
+    },
+    {
       "id": "byocore",
       "name": "바이오코어 1000억 유산균",
       "nameEn": "BYO CORE",

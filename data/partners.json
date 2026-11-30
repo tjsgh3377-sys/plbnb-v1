@@ -4,19 +4,23 @@
     {
       "id": "namyang",
       "company": "남양유업",
-      "field": "유제품",
+      "field": "유제품 · 분유",
       "brands": [
         "불가리스",
         "불가리스 핏",
-        "위력 · 위쎈"
+        "위력 · 위쎈",
+        "임페리얼드림XO",
+        "아이엠마더"
       ],
-      "summary": "발효유 제품에 PLBNB 균주(PL9988, PL60, PL9001)가 적용되었습니다.",
+      "summary": "발효유와 분유 제품에 PLBNB 균주(PL9988, PL60, PL9001, PL1536)가 적용되었습니다.",
       "logo": "images/partners/namyang.png",
       "url": "https://company.namyangi.com/ko/main",
       "products": [
         "bulgaris",
         "bulgaris-fit",
-        "wiryeok-wissen"
+        "wiryeok-wissen",
+        "imperial-dream-xo",
+        "i-am-mother"
       ]
     },
     {
@@ -45,6 +49,22 @@
       "url": "",
       "products": [
         "lactofit"
+      ]
+    },
+    {
+      "id": "sahmyook",
+      "company": "삼육식품",
+      "field": "음료",
+      "brands": [
+        "위조이",
+        "소이 트로피칼 퓨전"
+      ],
+      "summary": "음료 제품에 PLBNB 균주(PL9001)가 적용되었습니다.",
+      "logo": "",
+      "url": "",
+      "products": [
+        "wejoy",
+        "soy-tropical"
       ]
     },
     {
