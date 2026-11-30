@@ -389,3 +389,5 @@ a.chip:hover { border-color: var(--brand-blue); background: #fff; }
 .clip { margin-top: 28px; max-width: 360px; } .clip img { border: 1px solid var(--gray-200); border-radius: 6px; } .clip figcaption { margin-top: 8px; font-size: 15px; color: var(--gray-600); }
 .gallery { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
 @media (max-width: 767px) { .media__body:has(.media__thumb) { grid-template-columns: 84px 1fr; column-gap: 14px; } .media__thumb { height: 100px; } .timeline ul li .mon { width: auto; } }
+/* 지정한 줄바꿈은 PC에서만 적용 (좁은 화면에서는 자연스럽게 흐르도록) */
+@media (max-width: 767px) { br.pcBr { display: none; } }

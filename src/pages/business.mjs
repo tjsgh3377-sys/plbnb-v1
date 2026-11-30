@@ -14,7 +14,7 @@ const AREAS = [
 const ONGOING = ['글루텐 저감 유산균', 'GABA 유제품 유산균', '곰팡이 억제 유산균'];
 
 const TECH = [
-  { title: '항생제내성균주은행', en: 'Culture Collection of Antimicrobial Resistant Microbes', url: 'http://knrrb.ccarm-bio.or.kr', text: '1999년부터 항생제내성균주은행을 ISO 20488-1에 따라 운영하여 균주의 수집, 동정, 보존, 분양을 수행하고 있습니다.', points: ['17종 총 14,000주 보유', '신약 개발에 필요한 내성 균주 분양', '개발된 신약의 MIC 측정 서비스'] },
+  { title: '항생제내성균주은행', en: 'Culture Collection of Antimicrobial Resistant Microbes', url: 'http://knrrb.ccarm-bio.or.kr', text: '1999년부터 항생제내성균주은행을 ISO 20488-1에 따라 운영하여|균주의 수집, 동정, 보존, 분양을 수행하고 있습니다.', points: ['17종 총 14,000주 보유', '신약 개발에 필요한 내성 균주 분양', '개발된 신약의 MIC 측정 서비스'] },
   { title: '마이크로바이옴 은행', en: 'Microbiome Bank', text: '', points: ['유산균 약 3,000주 보유', 'GRAS 유산균 약 400주 보유'] },
   { title: '균주 분리·보존', en: 'Isolation & Preservation', text: '사람과 식품에서 유산균을 분리하고, 장기간 활성을 유지하도록 보존합니다.', points: ['인체(피부, 장, 질, 모유 등), 식품, 동물에서 균주 분리', '16S 염기서열 분석으로 균주 동정', '장기 보존'] },
   { title: '균주 분석', en: 'Analysis', text: '식약처 안전성 기준에 따라 균주의 안전성과 특성을 실험으로 확인합니다.', points: ['안전성 검사: 항생제 내성, 용혈, 유해물질 생산, 세포 독성', '유산균 항생제 내성 검사 (MIC, MBC)', '추출물·합성물의 세균 억제 측정', '내성 기전 연구 (베타락타메이즈, 항생제 배출·변형, 내성 유전자 확인)', 'RAPD 분석'] },
@@ -80,7 +80,7 @@ ${inquiryCta('함께 연구할 주제가 있으신가요?', '연구 분야와 �
 <section class="techList">${TECH.map((t, n) => `
   <article class="tech">
     <div class="tech__head"><span class="no">${String(n + 1).padStart(2, '0')}</span><h2>${esc(t.title)}</h2><p class="en">${esc(t.en)}</p></div>
-    <div class="tech__body">${t.text ? `<p>${esc(t.text)}</p>` : ''}${t.url ? `<p><a class="textLink" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.url.replace(/^https?:\/\//, ''))} <span class="sr-only">(새 창)</span></a></p>` : ''}<ul class="dotList">${t.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
+    <div class="tech__body">${t.text ? `<p>${esc(t.text).replace('|', ' <br class="pcBr">')}</p>` : ''}${t.url ? `<p><a class="textLink" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.url.replace(/^https?:\/\//, ''))} <span class="sr-only">(새 창)</span></a></p>` : ''}<ul class="dotList">${t.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
   </article>`).join('')}
 </section>
 <section class="split split--rev">
