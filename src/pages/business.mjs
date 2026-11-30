@@ -3,7 +3,7 @@ import { esc, btn, arrow, inquiryCta, img } from '../lib.mjs';
 
 // 연구 분야 정의. 균주 자체(개발현황 > 균주 정보)와 구분해, 분야별 연구 목적과 내용을 설명한다.
 const AREAS = [
-  { key: '장 건강·면역', en: 'Gut Health & Immunity', purpose: '한국인에게서 분리한 균주 가운데 장에 잘 부착하고 안전한 균주를 찾습니다.', content: '국내 장수마을 8곳의 건강한 고령자와 한국인 모유에서 유산균을 분리하고, 병원균 억제·항생제 감수성·내산성·내담즙성·장 세포 부착능을 평가해 균주를 선발합니다.' },
+  { key: '장 건강·면역', en: 'Gut Health & Immunity', purpose: '한국인에게서 분리한 균주 가운데 장에 잘 부착하고 안전한 균주를 찾습니다.', content: '국내 장수마을 8곳의 건강한 고령자와 한국인 모유, 영유아, 건강한 성인, 각종 식품에서 유산균을 분리하고, 병원균 억제·항생제 감수성·내산성·내담즙성·장 세포 부착능을 평가해 균주를 선발합니다.' },
   { key: '장뇌축·GABA', en: 'Gut-Brain Axis & GABA', purpose: '유산균이 발효 과정에서 만드는 GABA(감마 아미노부티르산)를 연구합니다.', content: 'GABA를 생성하는 균주를 선발하고, 부추를 이용해 GABA 생산량을 높이는 발효 방법을 개발하고 있습니다. 생쥐와 사람을 대상으로 한 연구 결과를 학술지에 발표했습니다.' },
   { key: '비타민 생성', en: 'Vitamin Production', purpose: '비타민을 스스로 생성하는 균주를 찾습니다.', content: '비타민 B9(엽산)을 생성하는 균주와 비타민 B12를 생성하는 균주를 발굴해 각각 특허로 등록했습니다.' },
   { key: '체지방·대사', en: 'Metabolism', purpose: '기능성 대사산물을 만드는 유산균과 대사의 관계를 연구합니다.', content: '공액리놀레산(CLA)을 생성하는 사람 유래 균주를 선발하고, 비만 동물 모델과 사람의 혈중 CLA 변화를 살펴본 연구를 발표했습니다.' },
@@ -14,9 +14,10 @@ const AREAS = [
 const ONGOING = ['글루텐 저감 유산균', 'GABA 유제품 유산균', '곰팡이 억제 유산균'];
 
 const TECH = [
-  { title: '균주은행 운영', en: 'Culture Collection', text: '1999년부터 항생제내성균주은행을 운영하며 균주의 수집, 동정, 보존, 분양을 수행해 왔습니다.', points: ['유산균 12개 속, 약 3,000주 보유', 'GRAS 유산균 19종 보유', '항생제내성균주은행(CCARM) 운영 경험', '연구용 균주 분양'] },
+  { title: '항생제내성균주은행', en: 'Culture Collection of Antimicrobial Resistant Microbes', url: 'http://knrrb.ccarm-bio.or.kr', text: '1999년부터 항생제내성균주은행을 ISO 20488-1에 따라 운영하여 균주의 수집, 동정, 보존, 분양을 수행하고 있습니다.', points: ['17종 총 14,000주 보유', '신약 개발에 필요한 내성 균주 분양', '개발된 신약의 MIC 측정 서비스'] },
+  { title: '마이크로바이옴 은행', en: 'Microbiome Bank', text: '', points: ['유산균 약 3,000주 보유', 'GRAS 유산균 약 400주 보유'] },
   { title: '균주 분리·보존', en: 'Isolation & Preservation', text: '사람과 식품에서 유산균을 분리하고, 장기간 활성을 유지하도록 보존합니다.', points: ['인체(피부, 장, 질, 모유 등), 식품, 동물에서 균주 분리', '16S 염기서열 분석으로 균주 동정', '장기 보존'] },
-  { title: '균주 분석', en: 'Analysis', text: '식약처 안전성 기준에 따라 균주의 안전성과 특성을 실험으로 확인합니다.', points: ['안전성 검사: 항생제 내성, 용혈, 유해물질 생산, 세포 독성', '유산균 항생제 내성 검사', 'MIC·MBC 측정', '추출물·합성물의 세균 억제 측정', '내성 기전 연구 (베타락타메이즈, 항생제 배출·변형, 내성 유전자 확인)', 'RAPD 분석'] },
+  { title: '균주 분석', en: 'Analysis', text: '식약처 안전성 기준에 따라 균주의 안전성과 특성을 실험으로 확인합니다.', points: ['안전성 검사: 항생제 내성, 용혈, 유해물질 생산, 세포 독성', '유산균 항생제 내성 검사 (MIC, MBC)', '추출물·합성물의 세균 억제 측정', '내성 기전 연구 (베타락타메이즈, 항생제 배출·변형, 내성 유전자 확인)', 'RAPD 분석'] },
   { title: '배양·발효', en: 'Culture & Fermentation', text: '균주 특성에 맞는 배양 조건을 찾고, 발효를 통해 유용한 대사산물을 얻습니다.', points: ['GABA 생산을 높이는 부추 발효 방법 (특허 출원)', '연구용 특수 배지 제조'] },
   { title: '기능성 연구개발', en: 'Functional R&D', text: '균주의 기능을 세포·동물·인체 수준에서 단계적으로 검증합니다.', points: ['기능성 유산균 개발 연구', '시험관(in vitro)·동물(in vivo) 실험을 통한 안전성과 기능성 확인', '장 정착성, 병원균 억제능 등 평가', 'BSL2 실험실 보유'] },
 ];
@@ -69,7 +70,7 @@ ${inquiryCta('함께 연구할 주제가 있으신가요?', '연구 분야와 �
 
   const technology = {
     path: 'business/technology.html', group: 'business', item: 'technology', title: '보유 기술',
-    desc: 'PLBNB의 보유 기술. 균주은행 운영 경험, 균주 분리·보존, 균주 분석, 배양·발효, 기능성 연구개발 역량과 연구 서비스를 소개합니다.',
+    desc: 'PLBNB의 보유 기술. 항생제내성균주은행과 마이크로바이옴 은행 운영, 균주 분리·보존, 균주 분석, 배양·발효, 기능성 연구개발 역량과 연구 서비스를 소개합니다.',
     lead: '균주 자체가 아니라, 균주를 찾고 지키고 검증하는 기술을 소개합니다.',
     body: `
 <section>
@@ -79,7 +80,7 @@ ${inquiryCta('함께 연구할 주제가 있으신가요?', '연구 분야와 �
 <section class="techList">${TECH.map((t, n) => `
   <article class="tech">
     <div class="tech__head"><span class="no">${String(n + 1).padStart(2, '0')}</span><h2>${esc(t.title)}</h2><p class="en">${esc(t.en)}</p></div>
-    <div class="tech__body"><p>${esc(t.text)}</p><ul class="dotList">${t.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
+    <div class="tech__body">${t.text ? `<p>${esc(t.text)}</p>` : ''}${t.url ? `<p><a class="textLink" href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.url.replace(/^https?:\/\//, ''))} <span class="sr-only">(새 창)</span></a></p>` : ''}<ul class="dotList">${t.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
   </article>`).join('')}
 </section>
 <section class="split split--rev">
