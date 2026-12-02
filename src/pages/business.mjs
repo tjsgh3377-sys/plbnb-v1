@@ -9,7 +9,7 @@ const AREAS = [
   { key: '체지방·대사', en: 'Metabolism', purpose: '기능성 대사산물을 만드는 유산균과 대사의 관계를 연구합니다.', content: '공액리놀레산(CLA)을 생성하는 사람 유래 균주를 선발하고, 비만 동물 모델과 사람의 혈중 CLA 변화를 살펴본 연구를 발표했습니다.' },
   { key: '위 건강', en: 'Gastric Health', purpose: '헬리코박터 파일로리의 위세포 부착을 방해하는 유산균을 연구합니다.', content: '사람 위세포주에서 헬리코박터의 부착과 성장을 억제하는 균주를 선발해 2002년 국제 학술지에 발표했습니다.' },
   { key: '여성 건강', en: "Women's Health", purpose: '여성 건강에 적합한 후보 균주를 찾습니다.', content: '과산화수소 생성능이 높은 균주를 선발하고, 질 유래 유해균의 성장과 부착 억제를 평가했습니다.' },
-  { key: '구강·골', en: 'Oral & Bone', purpose: '유산균이 구강과 골세포에 미치는 영향을 연구합니다.', content: '골세포에서의 골결절 형성과 충치균 억제를 함께 살펴본 세포 연구를 발표했습니다.' },
+  { key: '구강건강·골형성 촉진', en: 'Oral Health & Bone Formation', purpose: '유산균이 구강과 골세포에 미치는 영향을 연구합니다.', content: '골세포에서의 골결절 형성과 충치균 억제를 함께 살펴본 세포 연구를 발표했습니다.' },
 ];
 const ONGOING = ['글루텐 저감 유산균', 'GABA 유제품 유산균', '곰팡이 억제 유산균'];
 
@@ -38,7 +38,7 @@ export default function (db) {
 
   const research = {
     path: 'business/business.html', group: 'business', item: 'research', title: '주요 연구 분야',
-    desc: 'PLBNB의 주요 연구 분야. 장 건강·면역, 장뇌축·GABA, 비타민 생성, 체지방·대사, 위 건강, 여성 건강, 구강·골 분야의 연구 목적과 내용, 관련 균주를 소개합니다.',
+    desc: 'PLBNB의 주요 연구 분야. 장 건강·면역, 장뇌축·GABA, 비타민 생성, 체지방·대사, 위 건강, 여성 건강, 구강건강·골형성 촉진 분야의 연구 목적과 내용, 관련 균주를 소개합니다.',
     lead: '균주마다 무엇을 하는지 실험으로 확인하고, 그 결과를 논문과 특허로 남깁니다.',
     body: `
 <section>
