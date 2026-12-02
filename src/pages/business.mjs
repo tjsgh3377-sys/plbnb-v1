@@ -14,15 +14,15 @@ const AREAS = [
 const ONGOING = ['글루텐 저감 유산균', 'GABA 유제품 유산균', '곰팡이 억제 유산균'];
 
 const TECH = [
-  { title: '항생제내성균주은행', en: 'Culture Collection of Antimicrobial Resistant Microbes', url: 'http://knrrb.ccarm-bio.or.kr', text: '1999년부터 항생제내성균주은행을 ISO 20488-1에 따라 운영하여|균주의 수집, 동정, 보존, 분양을 수행하고 있습니다.', points: ['17종 총 14,000주 보유', '신약 개발에 필요한 내성 균주 분양', '개발된 신약의 MIC 측정 서비스'] },
+  { title: '항생제내성균주은행', en: 'Culture Collection of Antimicrobial Resistant Microbes', url: 'http://knrrb.ccarm-bio.or.kr', text: '1999년부터 항생제내성균주은행을 ISO 20387과 ISO 24088-1에 따라 운영하여|균주의 수집, 동정, 보존, 분양을 수행하고 있습니다.', points: ['17종 총 14,000주 보유', '신약 개발에 필요한 내성 균주 분양', '개발된 신약의 MIC 측정 서비스'] },
   { title: '마이크로바이옴 은행', en: 'Microbiome Bank', text: '', points: ['유산균 약 3,000주 보유', 'GRAS 유산균 약 400주 보유'] },
   { title: '균주 분리·보존', en: 'Isolation & Preservation', text: '사람과 식품에서 유산균을 분리하고, 장기간 활성을 유지하도록 보존합니다.', points: ['인체(피부, 장, 질, 모유 등), 식품, 동물에서 균주 분리', '16S 염기서열 분석으로 균주 동정', '장기 보존'] },
   { title: '균주 분석', en: 'Analysis', text: '식약처 안전성 기준에 따라 균주의 안전성과 특성을 실험으로 확인합니다.', points: ['안전성 검사: 항생제 내성, 용혈, 유해물질 생산, 세포 독성', '유산균 항생제 내성 검사 (MIC, MBC)', '추출물·합성물의 세균 억제 측정', '내성 기전 연구 (베타락타메이즈, 항생제 배출·변형, 내성 유전자 확인)', 'RAPD 분석'] },
   { title: '배양·발효', en: 'Culture & Fermentation', text: '균주 특성에 맞는 배양 조건을 찾고, 발효를 통해 유용한 대사산물을 얻습니다.', points: ['GABA 생산을 높이는 부추 발효 방법 (특허 출원)', '연구용 특수 배지 제조'] },
   { title: '기능성 연구개발', en: 'Functional R&D', text: '균주의 기능을 세포·동물·인체 수준에서 단계적으로 검증합니다.', points: ['기능성 유산균 개발 연구', '시험관(in vitro)·동물(in vivo) 실험을 통한 안전성과 기능성 확인', '장 정착성, 병원균 억제능 등 평가', 'BSL2 실험실 보유'] },
 ];
-const PROCESS = ['시료 수집', '균주 분리', '동정·안전성 확인', '기능 검증', '특허·논문', '보존·분양'];
-const SERVICES = ['유산균주 분양', '유산균 내성 검사', 'B2B 유산균 공급', '기능성 유산균 개발 연구', '연구용 특수 배지 공급'];
+const PROCESS = ['시료 수집', '균주 분리', '동정·안전성 확인', '기능 검증', '특허·논문', '보존·공급'];
+const SERVICES = ['유산균 내성 검사', 'B2B 유산균 공급', '기능성 유산균 개발 연구', '연구용 특수 배지 공급'];
 
 const COOP = [
   { title: '균주 개발 및 공급', type: '균주 공급 문의', text: '보유 균주 가운데 제품 목적에 맞는 균주를 제안하고 공급합니다.', flow: ['용도·제형 협의', '후보 균주 제안', '시료 제공', '공급'] },
@@ -117,6 +117,8 @@ ${inquiryCta('분석·연구 서비스가 필요하신가요?', '필요한 항�
     <div><dt>유제품</dt><dd>발효유 제품용 균주 공급</dd></div>
     <div><dt>화장품</dt><dd>유산균 배양액의 화장품 소재 적용 연구</dd></div>
     <div><dt>의약</dt><dd>유산균 연구 성과를 바탕으로 한 신약 공동 개발</dd></div>
+    <div><dt>식품보존제</dt><dd>식품 보존 소재로의 유산균 적용</dd></div>
+    <div><dt>축산사료</dt><dd>축산 사료용 유산균 적용</dd></div>
   </dl>
   <div class="btnRow">${btn('@/business/products.html', '적용 제품 보기', 'btn btn--line')}${btn('@/partners/cases.html', '협력 사례 보기', 'btn btn--line')}</div>
 </section>

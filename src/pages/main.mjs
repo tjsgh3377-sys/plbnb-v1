@@ -55,7 +55,7 @@ export default function (db) {
     <div class="introText reveal">
       <p class="bluetext">About PLBNB</p>
       <h2 class="txt2">연구에서 출발한<br>프로바이오틱스 기업</h2>
-      <p class="txt3">${esc(site.legalName)}는 미생물 연구자가 30년 넘게 수집하고 검증해 온 유산균을 바탕으로 설립되었습니다. 기업 고객에게 균주 공급, 공동 연구, 기술 협력을 제공합니다.</p>
+      <p class="txt3">${esc(site.legalName)}는 미생물 학자가 30년 넘게 수집하고 검증해 온 유산균을 바탕으로 설립되었습니다. 기업 고객에게 균주 공급, 공동 연구, 기술 협력을 제공합니다.</p>
       <div class="btnRow">
         ${btn('@/business/business.html', '주요 연구 분야')}
         ${btn('@/business/cooperation.html', '협력 분야', 'btn btn--line')}

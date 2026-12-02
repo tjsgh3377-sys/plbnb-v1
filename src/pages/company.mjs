@@ -17,7 +17,7 @@ export default function (db) {
 <section class="split">
   <div class="split__text">
     <h2 class="secTit">연구에서 출발한 기업</h2>
-    <p>${esc(site.legalName)}는 미생물 연구자가 30년 넘게 수집하고 검증해 온 유산균을 산업 현장에 연결하기 위해 ${esc(site.founded)}년 설립되었습니다.</p>
+    <p>${esc(site.legalName)}는 미생물 학자가 30년 넘게 수집하고 검증해 온 유산균을 산업 현장에 연결하기 위해 ${esc(site.founded)}년 설립되었습니다.</p>
     <p>회사의 뿌리는 1999년 설립한 항생제내성균주은행(CCARM)과 2001년 설립한 프로바이오틱 연구소에 있습니다. 균주를 발굴하고, 기능을 실험으로 검증하고, 특허와 논문으로 근거를 남기는 연구 방식이 지금의 균주와 기술을 만들었습니다.</p>
     <p>${esc(company.vision)}</p>
   </div>
@@ -36,9 +36,9 @@ export default function (db) {
 <section>
   <h2 class="secTit">주요 경쟁력</h2>
   <ol class="numList">
-    <li><h3>연구자가 직접 발굴한 균주</h3><p>국내 장수마을, 모유 등 한국인에게서 분리한 균주를 직접 선발하고 보존합니다.</p></li>
+    <li><h3>연구자가 국내에서 직접 발굴한 균주</h3><p>국내 장수마을, 모유 등 한국인에게서 분리한 균주를 직접 선발하고 보존합니다.</p></li>
     <li><h3>논문과 특허로 남긴 근거</h3><p>균주별 연구 결과를 국제 학술지 논문과 특허로 공개해 왔습니다. 연구 단계와 적용 범위를 구분해 안내합니다.</p></li>
-    <li><h3>균주은행 운영 경험과 전용 실험실</h3><p>균주의 수집·동정·보존·분양을 오랫동안 수행해 왔으며, 유산균 개발에 맞춘 실험실(BSL2)을 갖추고 있습니다.</p></li>
+    <li><h3>균주은행 운영과 BSL2 실험실</h3><p>ISO 20387과 ISO 24088-1에 따라 균주은행을 운영하고 있습니다.</p></li>
     <li><h3>제품 적용 실적</h3><p>PLBNB의 균주는 유제품, 건강기능식품, 화장품 분야 고객사 제품에 적용되었습니다.</p></li>
   </ol>
   <div class="btnRow">${btn('@/business/strains.html', '균주 정보 보기')}${btn('@/business/patents.html', '특허 현황 보기', 'btn btn--line')}${btn('@/business/products.html', '적용 제품 보기', 'btn btn--line')}</div>
