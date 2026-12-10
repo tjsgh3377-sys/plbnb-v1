@@ -4,7 +4,7 @@
     "락토바실러스 계열",
     "비피도박테리움",
     "락토코커스",
-    "바이셀라"
+    "웨이셀라"
   ],
   "fields": [
     "위 건강",
@@ -223,9 +223,9 @@
       "id": "pl9001",
       "name": "PL9001",
       "species": "Weissella confusa",
-      "speciesKo": "바이셀라 콘푸사",
+      "speciesKo": "웨이셀라 콘푸사",
       "code": "PL9001",
-      "category": "바이셀라",
+      "category": "웨이셀라",
       "fields": [
         "위 건강",
         "구강건강·골형성 촉진"
@@ -248,9 +248,9 @@
       "id": "pl9023",
       "name": "PL9023",
       "species": "Weissella kimchii",
-      "speciesKo": "바이셀라 김치아이",
+      "speciesKo": "웨이셀라 김치아이",
       "code": "PL9023",
-      "category": "바이셀라",
+      "category": "웨이셀라",
       "fields": [
         "여성 건강"
       ],
