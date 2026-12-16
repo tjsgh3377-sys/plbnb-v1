@@ -11,14 +11,15 @@
       "techText": "균주 개발 및 자체 제품화",
       "image": "images/products/lizlacto.jpg",
       "officialUrl": "",
-      "_메모": "적용 균주와 특허는 제품 포장 표기를 따랐습니다. 포장에 함께 적힌 특허 10-1452234 (PL9988)는 현재 비공개(published:false)라 연결하지 않았습니다. 공개로 돌리면 related.patents 에 추가하세요.",
+      "_메모": "적용 균주와 특허는 제품 포장 표기를 따랐습니다.",
       "related": {
         "strains": [
           "pl9988",
           "pl186"
         ],
         "patents": [
-          "10-2973622"
+          "10-2973622",
+          "10-1452234"
         ]
       },
       "nameEn": "LEE's LACTO"

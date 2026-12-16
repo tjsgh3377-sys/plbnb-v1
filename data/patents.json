@@ -134,16 +134,11 @@
           "pl9988"
         ],
         "products": [
-          "bulgaris",
-          "lactofit",
-          "boryung-jangsu"
-        ],
-        "media": [
-          "yna-20151216"
+          "lizlacto"
         ]
       },
-      "published": false,
-      "_메모": "고객사가 홈페이지용으로 정리해 준 특허증 16건에 포함되지 않아 비공개로 전환(특허권자 표기: (주)피엘바이오). 공개하려면 published 줄을 지우세요."
+      "holder": "(주)피엘바이오",
+      "certImage": "images/patents/10-1452234.jpg"
     },
     {
       "id": "10-1335456",
