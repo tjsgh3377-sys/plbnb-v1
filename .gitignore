@@ -1,2 +1,17 @@
-# 고객사 원본 자료(대용량·개인정보 포함) — 저장소에 올리지 않습니다
+# 고객사 원본 자료(대용량·개인정보 포함)
 추가자료/
+
+# CodeIgniter
+/vendor/
+/.env
+/writable/cache/*
+/writable/logs/*
+/writable/session/*
+/writable/uploads/*
+/writable/debugbar/*
+/writable/database/*
+!/writable/*/index.html
+!/writable/*/.htaccess
+/public/uploads/*
+!/public/uploads/.gitkeep
+/writable/*.db

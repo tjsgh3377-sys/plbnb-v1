@@ -1,6 +1,6 @@
 {
   "version": "0.0.1",
   "configurations": [
-    { "name": "plbnb-static-2", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8766", "--bind", "127.0.0.1"], "port": 8766 }
+    { "name": "plbnb-ci4", "runtimeExecutable": "C:/Users/mycom/.tools/php83/php.exe", "runtimeArgs": ["spark", "serve", "--host", "localhost", "--port", "8080"], "port": 8080 }
   ]
 }
