@@ -7,18 +7,21 @@
       "company": "피엘비앤비",
       "category": "자체 개발 제품",
       "own": true,
-      "summary": "PLBNB가 출시한 자체 개발 제품입니다. 제품 사진과 상세 소개는 준비되는 대로 올리겠습니다.",
+      "summary": "PLBNB가 출시한 자체 개발 제품입니다. 한국인 유래 특허 유산균 2종(PL9988, PL186)이 적용되었습니다.",
       "techText": "균주 개발 및 자체 제품화",
-      "image": "",
+      "image": "images/products/lizlacto.jpg",
       "officialUrl": "",
-      "_메모": "임시 등록. 촬영 후 image 에 사진 경로를 넣고 summary 를 보완하세요. 적용 균주는 고객사 수정 요청(PL186 페이지에 추가)과 대표논문 리스트의 배합 계획(PL9988 + PL186 + PL9014)을 따랐습니다.",
+      "_메모": "적용 균주와 특허는 제품 포장 표기를 따랐습니다. 포장에 함께 적힌 특허 10-1452234 (PL9988)는 현재 비공개(published:false)라 연결하지 않았습니다. 공개로 돌리면 related.patents 에 추가하세요.",
       "related": {
         "strains": [
-          "pl186",
           "pl9988",
-          "pl9014"
+          "pl186"
+        ],
+        "patents": [
+          "10-2973622"
         ]
-      }
+      },
+      "nameEn": "LEE's LACTO"
     },
     {
       "id": "lactoforyou",
