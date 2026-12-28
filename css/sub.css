@@ -391,3 +391,7 @@ a.chip:hover { border-color: var(--brand-blue); background: #fff; }
 @media (max-width: 767px) { .media__body:has(.media__thumb) { grid-template-columns: 84px 1fr; column-gap: 14px; } .media__thumb { height: 100px; } .timeline ul li .mon { width: auto; } }
 /* 지정한 줄바꿈은 PC에서만 적용 (좁은 화면에서는 자연스럽게 흐르도록) */
 @media (max-width: 767px) { br.pcBr { display: none; } }
+/* 적용 제품: 상세보기 · 구매하기 버튼 줄 */
+.prodBtns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.product__body .prodBtns .btn { margin-top: 0; }
+@media (max-width: 767px) { .prodBtns .btn { flex: 1 1 140px; } }

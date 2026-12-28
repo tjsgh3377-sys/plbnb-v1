@@ -197,7 +197,10 @@ ${backBtn('@/business/patents.html', '특허 현황')}`,
           <div><dt>적용 균주</dt><dd>${(r.strains || []).map((s) => `<a class="chip" href="@/business/strains/${s.id}.html">${esc(s.name)}</a>`).join('') || '—'}</dd></div>
           <div><dt>관련 연구·기술</dt><dd>${esc(p.techText)}</dd></div>
         </dl>
-        <a class="btn btn--line btn--sm" href="@/business/products/${p.id}.html" aria-label="${esc(p.name)} 상세보기">상세보기 ${arrow}</a>
+        <div class="prodBtns">
+          <a class="btn btn--line btn--sm" href="@/business/products/${p.id}.html" aria-label="${esc(p.name)} 상세보기">상세보기 ${arrow}</a>${p.buyUrl ? `
+          <a class="btn btn--sm" href="${esc(p.buyUrl)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(p.name)} 구매하기 (새 창)">구매하기 ${arrow}</a>` : ''}
+        </div>
       </div>
     </li>`; }).join('')}
   </ul>
@@ -223,7 +226,7 @@ ${inquiryCta('제품에 적용할 균주를 찾고 계신가요?', '제품 유�
       <div><dt>적용 균주</dt><dd>${(r.strains || []).map((s) => `<a class="chip" href="@/business/strains/${s.id}.html">${esc(s.name)} · ${esc(s.species)}</a>`).join('') || '—'}</dd></div>
       <div><dt>적용 기술</dt><dd>${esc(p.techText)}</dd></div>
     </dl>
-    ${p.officialUrl ? `<div class="btnRow">${ext(p.officialUrl, '공식 제품 페이지')}</div>` : ''}
+    ${p.buyUrl || p.officialUrl ? `<div class="btnRow">${p.buyUrl ? `<a class="btn" href="${esc(p.buyUrl)}" target="_blank" rel="noopener noreferrer">구매하기 ${arrow}<span class="sr-only">(새 창)</span></a>` : ''}${p.officialUrl ? ext(p.officialUrl, '공식 제품 페이지') : ''}</div>` : ''}
   </div>
 </section>
 ${p.own ? '' : `<p class="note">이 제품은 ${esc(p.company)}의 제품입니다. ${esc(site.name)}는 균주와 관련 기술을 제공했으며, 완제품의 개발·제조·판매는 ${esc(p.company)}가 수행합니다.</p>`}
