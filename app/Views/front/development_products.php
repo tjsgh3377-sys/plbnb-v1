@@ -18,7 +18,12 @@
           <div><dt>적용 균주</dt><dd><?php if ($strains_of[$p['id']]): ?><?php foreach ($strains_of[$p['id']] as $s): ?><a class="chip" href="@/business/strains/<?= esc($s['id'], 'attr') ?>.html"><?= esc($s['name']) ?></a><?php endforeach ?><?php else: ?>—<?php endif ?></dd></div>
           <div><dt>관련 연구·기술</dt><dd><?= esc($p['techText']) ?></dd></div>
         </dl>
-        <a class="btn btn--line btn--sm" href="@/business/products/<?= esc($p['id'], 'attr') ?>.html" aria-label="<?= esc($p['name'], 'attr') ?> 상세보기">상세보기 <?= icon_arrow() ?></a>
+        <div class="prodBtns">
+          <a class="btn btn--line btn--sm" href="@/business/products/<?= esc($p['id'], 'attr') ?>.html" aria-label="<?= esc($p['name'], 'attr') ?> 상세보기">상세보기 <?= icon_arrow() ?></a>
+<?php if (! empty($p['buyUrl'])): ?>
+          <a class="btn btn--sm" href="<?= esc($p['buyUrl'], 'attr') ?>" target="_blank" rel="noopener noreferrer" aria-label="<?= esc($p['name'], 'attr') ?> 구매하기 (새 창)">구매하기 <?= icon_arrow() ?></a>
+<?php endif ?>
+        </div>
       </div>
     </li>
 <?php endforeach ?>

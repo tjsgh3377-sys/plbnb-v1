@@ -15,3 +15,6 @@
 /public/uploads/*
 !/public/uploads/.gitkeep
 /writable/*.db
+
+# 로컬 테스트 때 생기는 세션 파일
+/public/null/

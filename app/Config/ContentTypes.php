@@ -49,11 +49,12 @@ class ContentTypes extends BaseConfig
         'products' => [
             'table' => 'products', 'label' => '적용 제품', 'title' => 'name', 'order' => 'sort_order ASC, id ASC',
             'map' => ['name' => 'name', 'nameEn' => 'name_en', 'company' => 'company', 'category' => 'category', 'own' => 'is_own?',
-                'summary' => 'summary', 'techText' => 'tech_text', 'image' => 'image', 'officialUrl' => 'official_url'],
+                'summary' => 'summary', 'techText' => 'tech_text', 'image' => 'image', 'officialUrl' => 'official_url', 'buyUrl' => 'buy_url'],
             'form' => [
                 ['name', '제품명', 'text', ['required' => true]], ['name_en', '제품명(영문)', 'text'], ['company', '고객사 또는 제조사', 'text'],
                 ['category', '분류', 'text'], ['is_own', '자체 개발 제품', 'bool'], ['summary', '제품 소개', 'textarea'],
                 ['tech_text', '적용 기술', 'text'], ['image', '제품 이미지', 'image'], ['official_url', '공식 제품 페이지 주소', 'text'],
+                ['buy_url', '구매 링크', 'text', ['help' => '쇼핑몰의 제품 주소를 넣으면 목록과 상세페이지에 「구매하기」 버튼이 나옵니다. 비워 두면 버튼이 나오지 않습니다.']],
             ],
             'relations' => ['strains', 'patents', 'media', 'achievements', 'cases', 'columns'],
         ],

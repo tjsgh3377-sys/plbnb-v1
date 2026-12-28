@@ -20,8 +20,15 @@ $img_label = "{$p['company']} {$p['name']}";
       <div><dt>적용 균주</dt><dd><?php if ($strains): ?><?php foreach ($strains as $s): ?><a class="chip" href="@/business/strains/<?= esc($s['id'], 'attr') ?>.html"><?= esc($s['name']) ?> · <?= esc($s['species']) ?></a><?php endforeach ?><?php else: ?>—<?php endif ?></dd></div>
       <div><dt>적용 기술</dt><dd><?= esc($p['techText']) ?></dd></div>
     </dl>
+<?php if (! empty($p['buyUrl']) || ! empty($p['officialUrl'])): ?>
+    <div class="btnRow">
+<?php if (! empty($p['buyUrl'])): ?>
+      <a class="btn" href="<?= esc($p['buyUrl'], 'attr') ?>" target="_blank" rel="noopener noreferrer">구매하기 <?= icon_arrow() ?><span class="sr-only">(새 창)</span></a>
+<?php endif ?>
 <?php if (! empty($p['officialUrl'])): ?>
-    <div class="btnRow"><?= ext_link($p['officialUrl'], '공식 제품 페이지') ?></div>
+      <?= ext_link($p['officialUrl'], '공식 제품 페이지') ?>
+<?php endif ?>
+    </div>
 <?php endif ?>
   </div>
 </section>
